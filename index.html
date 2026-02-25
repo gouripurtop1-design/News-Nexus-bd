@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>নিউজ নেক্সাস বিডি</title>
+
+<style>
+body{
+    margin:0;
+    font-family:"Noto Sans Bengali", Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+header{
+    background:#c40000;
+    color:white;
+    padding:15px;
+    text-align:center;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav{
+    background:#111;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    padding:12px 18px;
+    text-decoration:none;
+}
+
+nav a:hover{
+    background:#c40000;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:15px;
+}
+
+.news-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:15px;
+}
+
+.card{
+    background:white;
+    border-radius:8px;
+    overflow:hidden;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+.card img{
+    width:100%;
+    height:170px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:10px;
+    margin:0;
+}
+
+.card p{
+    padding:0 10px 12px;
+    color:#555;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>নিউজ নেক্সাস বিডি</header>
+
+<nav>
+<a href="#">প্রচ্ছদ</a>
+<a href="#">রাজনীতি</a>
+<a href="#">খেলাধুলা</a>
+<a href="#">প্রযুক্তি</a>
+<a href="#">আন্তর্জাতিক</a>
+<a href="#">বিনোদন</a>
+</nav>
+
+<div class="container">
+
+<h2>সর্বশেষ খবর</h2>
+
+<div class="news-grid">
+
+<div class="card">
+<img src="https://picsum.photos/400/300?1">
+<h3>বাংলাদেশের অর্থনীতি দ্রুত এগোচ্ছে</h3>
+<p>দেশের বাজার ও অর্থনীতির সর্বশেষ পরিস্থিতি নিয়ে বিস্তারিত প্রতিবেদন।</p>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?2">
+<h3>সিরিজ জিতলো বাংলাদেশ ক্রিকেট দল</h3>
+<p>দুর্দান্ত পারফরম্যান্সে ঐতিহাসিক জয় পেল টাইগাররা।</p>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?3">
+<h3>২০২৬ সালের নতুন প্রযুক্তি ট্রেন্ড</h3>
+<p>এআই ও মোবাইল প্রযুক্তি বদলে দিচ্ছে ভবিষ্যৎ বাংলাদেশ।</p>
+</div>
+
+</div>
+</div>
+
+<footer>
+© ২০২৬ নিউজ নেক্সাস বিডি — সর্বস্বত্ব সংরক্ষিত
+</footer>
+
+</body>
+</html>
